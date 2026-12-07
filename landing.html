@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#193C32">
+  <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("motion")</script>
+  <title>Daffodil Residency · Alam Suria, Puncak Alam</title>
+  <meta name="description" content="Daffodil Residency, Alam Suria, Puncak Alam: 850 sq ft, 3 bedrooms, 2 bathrooms. Explore the home, facilities, floor plan and location.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/daffodil/exterior-lg.jpg" imagesrcset="assets/images/daffodil/exterior-sm.jpg 800w, assets/images/daffodil/exterior-lg.jpg 1600w" imagesizes="100vw">
+  <link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- A. Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" id="wordmark"></a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul id="navList"></ul>
+      </nav>
+      <a class="btn btn-small btn-solid header-cta" href="#enquire" id="navCta"></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="sr-only">Open menu</span><span class="menu-bars" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <ul id="mobileNavList"></ul>
+      <a class="btn btn-solid" href="#enquire" id="mobileNavCta"></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- B. Hero -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero-media" id="heroMedia"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light" id="heroEyebrow"></p>
+          <h1 class="hero-title" id="heroTitle"></h1>
+          <p class="hero-sub" id="heroSub"></p>
+          <ul class="hero-facts" id="heroFacts"></ul>
+          <div class="hero-actions">
+            <a class="btn btn-champagne" href="#overview" id="heroPrimary"></a>
+            <button class="btn btn-outline-light" type="button" data-whatsapp id="heroSecondary"></button>
+          </div>
+        </div>
+      </div>
+      <p class="hero-credit" id="heroCredit"></p>
+      <a class="scroll-cue" href="#overview" aria-label="Scroll to overview"><span></span></a>
+    </section>
+
+    <!-- C. Property introduction -->
+    <section class="section intro" id="overview" aria-labelledby="introTitle">
+      <div class="wrap intro-grid">
+        <div class="intro-media reveal">
+          <figure class="intro-main" id="introImage"></figure>
+          <figure class="intro-detail" id="introDetail"></figure>
+        </div>
+        <div class="intro-copy reveal">
+          <p class="eyebrow" id="introEyebrow"></p>
+          <h2 class="section-title" id="introTitle"></h2>
+          <div class="intro-body" id="introBody"></div>
+          <p class="location-label" id="introLocation"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Property highlights -->
+    <section class="section highlights" id="highlights" aria-labelledby="highlightsTitle">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow" id="highlightsEyebrow"></p>
+          <h2 class="section-title" id="highlightsTitle"></h2>
+        </header>
+        <ul class="highlight-grid reveal" id="highlightGrid"></ul>
+      </div>
+    </section>
+
+    <!-- E. Facilities -->
+    <section class="section facilities dark" id="facilities" aria-labelledby="facilitiesTitle">
+      <div class="wrap">
+        <header class="section-head split reveal">
+          <div><p class="eyebrow eyebrow-light" id="facilitiesEyebrow"></p><h2 class="section-title" id="facilitiesTitle"></h2></div>
+          <p class="section-intro" id="facilitiesIntro"></p>
+        </header>
+        <div class="facility-feature reveal" id="facilityFeatured"></div>
+        <ul class="facility-more reveal" id="facilityMore"></ul>
+      </div>
+    </section>
+
+    <!-- F. Interior gallery -->
+    <section class="section gallery" id="gallery" aria-labelledby="galleryTitle">
+      <div class="wrap">
+        <header class="section-head split reveal">
+          <div><p class="eyebrow" id="galleryEyebrow"></p><h2 class="section-title" id="galleryTitle"></h2></div>
+          <p class="section-intro" id="galleryIntro"></p>
+        </header>
+        <ul class="mosaic reveal" id="galleryGrid"></ul>
+        <p class="fine-print" id="galleryNote"></p>
+      </div>
+    </section>
+
+    <!-- G. Floor plan -->
+    <section class="section floorplan" id="floor-plan" aria-labelledby="floorTitle">
+      <div class="wrap floor-grid">
+        <div class="floor-frame reveal">
+          <button class="floor-image" type="button" id="floorImageBtn"></button>
+          <p class="fine-print" id="floorDisclaimer"></p>
+        </div>
+        <div class="floor-copy reveal">
+          <p class="eyebrow" id="floorEyebrow"></p>
+          <h2 class="section-title" id="floorTitle"></h2>
+          <p class="section-intro" id="floorIntro"></p>
+          <dl class="floor-stats" id="floorStats"></dl>
+          <ul class="room-list" id="roomList"></ul>
+          <div class="price-line"><span>Pricing</span><strong id="pricing"></strong></div>
+          <div class="floor-actions">
+            <button class="btn btn-solid" type="button" id="viewFloorPlan">View Floor Plan</button>
+            <a class="btn btn-outline" href="#enquire">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Location -->
+    <section class="section location" id="location" aria-labelledby="locationTitle">
+      <div class="wrap">
+        <header class="section-head split reveal">
+          <div><p class="eyebrow" id="locationEyebrow"></p><h2 class="section-title" id="locationTitle"></h2></div>
+          <p class="section-intro" id="locationIntro"></p>
+        </header>
+        <div class="location-grid">
+          <div class="map-frame reveal">
+            <iframe id="mapFrame" title="Map showing Daffodil Residency" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <a class="btn btn-small btn-solid map-open" id="mapLink" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+          </div>
+          <div class="places reveal">
+            <ul class="place-list" id="placeList"></ul>
+            <p class="fine-print" id="locationNote"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. Enquiry -->
+    <section class="section enquire dark" id="enquire" aria-labelledby="enquireTitle">
+      <div class="wrap enquire-grid">
+        <div class="enquire-copy reveal">
+          <p class="eyebrow eyebrow-light" id="enquireEyebrow"></p>
+          <h2 class="section-title" id="enquireTitle"></h2>
+          <p class="enquire-body" id="enquireBody"></p>
+          <div class="enquire-alt">
+            <span>Prefer to chat?</span>
+            <button class="btn btn-outline-light" type="button" data-whatsapp>WhatsApp an Agent</button>
+          </div>
+        </div>
+        <div class="form-card reveal">
+          <form id="enquiryForm" novalidate>
+            <div class="field">
+              <label for="fName">Name <span aria-hidden="true">*</span></label>
+              <input id="fName" name="name" type="text" autocomplete="name" required aria-describedby="fNameError">
+              <p class="field-error" id="fNameError" hidden>Please enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="fPhone">Phone number <span aria-hidden="true">*</span></label>
+              <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 012-345 6789" required aria-describedby="fPhoneError">
+              <p class="field-error" id="fPhoneError" hidden>Please enter a valid phone number.</p>
+            </div>
+            <div class="field">
+              <label for="fMessage">Message <span class="optional">(optional)</span></label>
+              <textarea id="fMessage" name="message" rows="4"></textarea>
+            </div>
+            <button class="btn btn-champagne btn-block" type="submit" id="formSubmit"></button>
+            <p class="form-hint">Demo form: your details are not sent or stored.</p>
+          </form>
+          <div class="form-success" id="formSuccess" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <p id="formSuccessText"></p>
+            <div class="success-actions">
+              <button class="btn btn-champagne" type="button" data-whatsapp>WhatsApp an Agent</button>
+              <button class="btn btn-text" type="button" id="formReset">Submit another enquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="wordmark" href="index.html" id="footerWordmark"></a>
+          <p class="footer-location" id="footerLocation"></p>
+        </div>
+        <nav aria-label="Footer"><ul class="footer-links" id="footerLinks"></ul></nav>
+        <button class="btn btn-champagne" type="button" data-whatsapp>WhatsApp an Agent</button>
+      </div>
+      <div class="footer-bottom">
+        <p id="footerDisclaimer"></p>
+        <p id="footerCredit"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating + sticky mobile actions -->
+  <button class="wa-fab" type="button" data-whatsapp aria-label="WhatsApp an agent" id="waFab"></button>
+  <div class="mobile-bar" id="mobileBar">
+    <a class="btn btn-solid" href="#enquire">Enquire Now</a>
+    <button class="btn btn-champagne" type="button" data-whatsapp>WhatsApp</button>
+  </div>
+
+  <!-- Lightbox (gallery, facilities, floor plan) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <figure class="lb-figure">
+      <img id="lbImage" alt="">
+      <figcaption><span id="lbCaption"></span><span class="lb-count" id="lbCount"></span></figcaption>
+    </figure>
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close image viewer"></button>
+    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous image"></button>
+    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next image"></button>
+  </div>
+
+  <!-- WhatsApp demo notice -->
+  <dialog class="wa-dialog" id="waDialog" aria-labelledby="waDialogTitle">
+    <form method="dialog">
+      <p class="eyebrow">Demo preview</p>
+      <h2 id="waDialogTitle">WhatsApp an Agent</h2>
+      <p class="wa-dialog-text">In the live version, this button opens a WhatsApp chat with the property consultant, with this message ready to send:</p>
+      <blockquote class="wa-bubble" id="waMessage"></blockquote>
+      <p class="wa-number">Agent: <strong id="waNumber"></strong></p>
+      <p class="wa-dialog-note">This is a demo. No chat has been opened and no message has been sent.</p>
+      <button class="btn btn-solid btn-block" value="close">Close</button>
+    </form>
+  </dialog>
+
+  <script src="assets/js/property-config.js"></script>
+  <script src="assets/js/landing.js"></script>
+</body>
+</html>
